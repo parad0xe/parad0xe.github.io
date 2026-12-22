@@ -198,7 +198,6 @@ span.rp,.tkf span.rp{display:inline-grid;place-items:center;flex:none;box-sizing
 @media(min-width:1040px){.top{position:sticky;top:0;z-index:20}html{scroll-padding-top:var(--toph,57px)}}
 .top .in{max-width:1240px;margin:0 auto;padding:10px max(16px,4vw);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
-.logo{width:24px;height:24px;border-radius:6px;background:var(--fg);display:grid;place-items:center}.logo i{width:10px;height:10px;border:2px solid var(--bg);border-radius:3px}
 .pick{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.picks{display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap}.pick>span{font-size:14px;color:var(--mut)}
 .seg{display:inline-flex;flex-wrap:wrap;gap:4px;background:var(--sub);border:1px solid var(--bd);border-radius:10px;padding:3px}
 .seg button{min-height:40px;padding:0 14px;border:0;border-radius:7px;background:transparent;color:var(--mut);font:500 14px Geist,Inter,system-ui,sans-serif;cursor:pointer}
@@ -498,7 +497,7 @@ main{max-width:820px;padding:32px 0 48px;width:100%}
         <h3>Les artefacts</h3>
         <p class="intro">À chaque artefact correspond un engagement de l'équipe&nbsp;: un objectif à atteindre, ou un niveau de qualité à respecter. L'équipe mesure son avancement par rapport à cet engagement.</p>
         <div class="cards3">
-          <div class="card"><h4>Product Backlog</h4><p>La liste ordonnée de tout ce qu'il faut faire sur le produit.</p><div class="eng"><b>Engagement&nbsp;: Product Goal.</b> La cible que l'équipe vise pour le produit, une seule à la fois. Dans ce guide, le Product Goal est la cible de la première version.</div></div>
+          <div class="card"><h4>Product Backlog</h4><p>La liste ordonnée de tout ce qu'il faut faire sur le produit.</p><div class="eng"><b>Engagement&nbsp;: Product Goal.</b> La cible que l'équipe vise pour le produit, une seule à la fois. Dans ce guide, le Product Goal est l'objectif produit&nbsp;: ce que les utilisateurs pourront faire une fois la première version livrée.</div></div>
           <div class="card"><h4>Sprint Backlog</h4><p>L'objectif du sprint, les éléments choisis et le plan pour les réaliser.</p><div class="eng"><b>Engagement&nbsp;: Sprint Goal.</b> L'objectif unique du sprint.</div></div>
           <div class="card"><h4>Incrément</h4><p>Une ou plusieurs user stories terminées, ajoutées au produit et utilisables.</p><div class="eng"><b>Engagement&nbsp;: Definition of Done.</b> Les conditions que toute user story doit remplir pour être terminée, et donc faire partie de l'Incrément.</div></div>
         </div>
@@ -818,7 +817,7 @@ details.pel>summary:hover .pet h4{text-decoration:underline;text-underline-offse
         </div>
         <div id="ve-cadrer-2"><h3>Les notions</h3><dl class="mod">
           <div><dt>Vision</dt><dd>Pour qui est le produit, quel besoin il couvre, ce qu'il apporte et ce qui le distingue de la solution actuelle, sans parler de fonctionnalités.</dd></div>
-          <div><dt>Objectif produit</dt><dd>La cible que l'équipe vise pour la première version du produit. Chaque user story de la version 1 doit contribuer à l'objectif produit. En anglais&nbsp;: Product Goal.<span class="vex">Exemple&nbsp;: qu'une colocation puisse partager ses dépenses à parts égales et savoir qui doit combien, sans tableur.</span></dd></div>
+          <div><dt>Objectif produit</dt><dd>Première étape vers la vision&nbsp;: ce que les utilisateurs pourront faire une fois la première version livrée. Chaque user story de la version 1 doit contribuer à l'objectif produit. En anglais&nbsp;: Product Goal.<span class="vex">Exemple&nbsp;: qu'une colocation puisse partager ses dépenses à parts égales et savoir qui doit combien, sans tableur.</span></dd></div>
           <div><dt>Profil</dt><dd>Un type d'utilisateur&nbsp;: son contexte, ses objectifs, ses frustrations et ce qu'il doit pouvoir faire dans le produit.</dd></div>
           <div><dt>Exigence</dt><dd>Une condition que le produit doit remplir, imposée par une source extérieure à l'équipe ou décidée par l'équipe.<span class="vex">Exemple&nbsp;: «&nbsp;Le service doit permettre à un participant d'ajouter une dépense partagée.&nbsp;»</span></dd></div>
         </dl></div>
@@ -848,9 +847,9 @@ details.pel>summary:hover .pet h4{text-decoration:underline;text-underline-offse
       <p class="lead">Avant de lister des fonctionnalités, l'équipe s'accorde sur la raison d'être du produit et sur ce que vise sa première version.</p>
       <div class="bd">
         <div><h3>Ce que c'est</h3>
-          <p>La <strong>vision</strong> dit pour qui est le produit, quel besoin il couvre, ce qu'il apporte et ce qui le distingue de la solution actuelle, sans parler de fonctionnalités. Elle suit le modèle de Geoffrey Moore (<em>Crossing the Chasm</em>).</p>
-          <p>L'<strong>objectif produit</strong> est la cible de la première version. Dans ce guide, l'objectif produit joue le rôle du Product Goal, que le Guide Scrum définit comme un objectif à long terme.</p>
-          <p>La vision et l'objectif produit aident à choisir&nbsp;: entre deux idées, l'équipe garde l'idée qui contribue à l'objectif produit.</p>
+          <p>La <strong>vision</strong> explique pourquoi le produit existe, sans citer de fonctionnalité. Elle indique les utilisateurs visés, leur besoin, ce que le produit leur apporte et ce qui le distingue des solutions existantes.</p>
+          <p>L'<strong>objectif produit</strong> est la première étape vers cette vision&nbsp;: ce que les utilisateurs pourront faire une fois la première version livrée. Il doit être vérifiable&nbsp;: à la livraison, l'équipe peut dire s'il est atteint. Dans Scrum, il s'appelle le Product Goal, et l'équipe n'en vise qu'un seul à la fois.</p>
+          <p>L'équipe se sert des deux pour trier les idées. Une idée qui ne répond pas au besoin décrit dans la vision est écartée. Une idée qui ne contribue pas à l'objectif produit attend une version suivante.</p>
           <p class="nlink" data-only="standard complet">Pour les rédiger pas à pas&nbsp;: <a href="#pr-cadrer-vision">En pratique · Vision</a>.</p>
         </div>
         <div><h3>À éviter, correct</h3>
@@ -871,6 +870,7 @@ details.pel>summary:hover .pet h4{text-decoration:underline;text-underline-offse
           <ul class="pit">
             <li>Sauter l'étape parce que «&nbsp;tout le monde est d'accord&nbsp;»&nbsp;: les désaccords réapparaissent au moment de prioriser.</li>
             <li>Une vision trop longue pour être retenue&nbsp;: si l'équipe ne peut pas la redire de mémoire, la vision n'aide plus à choisir.</li>
+            <li>Plusieurs objectifs produit à la fois&nbsp;: l'équipe ne sait plus quelle idée réaliser en premier.</li>
           </ul>
         </div>
         <details class="more pfold adv"><summary>Pour aller plus loin</summary><div>
@@ -909,7 +909,7 @@ details.pel>summary:hover .pet h4{text-decoration:underline;text-underline-offse
         <div><h3>Ce que c'est</h3>
           <p>Un <strong>profil</strong> décrit un type d'utilisateur&nbsp;: son contexte, ses objectifs, ses frustrations actuelles et ce qu'il doit pouvoir faire dans le produit.</p>
           <p>Les profils disent pour qui l'équipe construit, et quels droits chacun aura. En phase 2, chaque fonctionnalité sera écrite du point de vue de l'un d'eux.</p>
-          <p>Ces profils sont des <strong>proto-personas</strong> (Jeff Gothelf, <em>Lean UX</em>)&nbsp;: des hypothèses fondées sur ce que l'équipe sait déjà, à confirmer auprès de vrais utilisateurs.</p>
+          <p>Ces profils sont des <strong>proto-personas</strong>&nbsp;: des hypothèses fondées sur ce que l'équipe sait déjà, à confirmer auprès de vrais utilisateurs.</p>
           <p class="nlink" data-only="standard complet">Pour les rédiger pas à pas&nbsp;: <a href="#pr-cadrer-profils">En pratique · Profils</a>.</p>
         </div>
         <div><h3>À éviter, correct</h3>
@@ -1032,7 +1032,7 @@ details.pel>summary:hover .pet h4{text-decoration:underline;text-underline-offse
           <p class="pnh">Selon votre contexte</p>
           <p><strong>Si vous travaillez seul&nbsp;:</strong> ajoutez aux objectifs du projet ce que vous voulez apprendre.</p>
           <p><strong>Si le projet est évalué&nbsp;:</strong> listez les objectifs du projet à partir de la grille d'évaluation&nbsp;: éléments visés, démonstration attendue, contraintes techniques.</p>
-          <p><strong>Si un client commande le produit&nbsp;:</strong> faites valider la vision et l'objectif produit par le client. La vision et l'objectif produit départageront ensuite deux idées.</p>
+          <p><strong>Si un client commande le produit&nbsp;:</strong> faites valider la vision et l'objectif produit par le client. S'il demande ensuite une fonctionnalité de plus, vérifiez avec lui qu'elle contribue à l'objectif produit.</p>
         </div>
         <div><h3>Comment les rédiger</h3>
         <ol class="psteps">
@@ -1041,7 +1041,7 @@ details.pel>summary:hover .pet h4{text-decoration:underline;text-underline-offse
           <li><div>Visez un groupe précis plutôt que «&nbsp;tout le monde&nbsp;».</div></li>
           <li><div>Relisez la vision&nbsp;: chacun doit pouvoir la redire de mémoire en moins de 30&nbsp;secondes. Sinon, simplifiez-la.</div></li>
           <li><div>Listez les objectifs du projet&nbsp;: ce que l'équipe veut obtenir grâce au produit.</div></li>
-          <li><div>Choisissez l'objectif du projet que vise la première version, puis précisez cet objectif&nbsp;: c'est l'objectif produit. Une idée qui n'y contribue pas attend une version suivante.</div></li>
+          <li><div>Choisissez l'objectif du projet que vise la première version. Écrivez ce que les utilisateurs pourront faire quand cet objectif sera atteint&nbsp;: c'est l'objectif produit. Une idée qui n'y contribue pas attend une version suivante.</div></li>
         </ol>
         <details class="pmod"><summary>Voir le modèle</summary><div class="code"><header><span>Vision</span><button class="btn" type="button" data-copy="p1-vis">Copier</button></header><pre id="p1-vis">## Vision
 Pour [groupe cible]
@@ -1055,6 +1055,7 @@ Contrairement à [solution actuelle],
 - 
 
 ## Objectif produit (version 1)
+Que [utilisateurs] puissent [ce qu'ils pourront faire].
 </pre></div></details></div>
         <div><h3>Exemple</h3>
         <div class="exr"><div class="pdoc"><div class="pdh"><span>Scope · Partage de dépenses</span><code class="t-gh">docs/SCOPE.md</code></div><div class="pdb">
@@ -1070,9 +1071,9 @@ Contrairement à [solution actuelle],
         <div class="t-gh"><p class="nlink">Le fichier <code>docs/SCOPE.md</code> du dépôt. Il accueillera aussi les profils.</p>
         <ol class="psteps"><li><div>Créer le fichier <code>docs/SCOPE.md</code> à partir du modèle.</div></li></ol></div></div>
         <div><h3>Vérifier</h3>
-        <ul class="ck"><li>La vision suit le modèle, du «&nbsp;Pour&nbsp;» au «&nbsp;Contrairement à&nbsp;».</li><li>La vision ne cite aucune fonctionnalité.</li><li>La vision vise un groupe précis.</li><li>Chacun peut redire la vision en moins de 30&nbsp;secondes.</li><li>L'objectif produit précise l'un des objectifs du projet.</li><li>Si un client commande le produit&nbsp;: la vision et l'objectif produit sont validés par le client.</li></ul></div>
+        <ul class="ck"><li>La vision suit le modèle, du «&nbsp;Pour&nbsp;» au «&nbsp;Contrairement à&nbsp;».</li><li>La vision ne cite aucune fonctionnalité.</li><li>La vision vise un groupe précis.</li><li>Chacun peut redire la vision en moins de 30&nbsp;secondes.</li><li>L'objectif produit précise l'un des objectifs du projet.</li><li>L'objectif produit est vérifiable&nbsp;: à la livraison, l'équipe pourra dire s'il est atteint.</li><li>Si un client commande le produit&nbsp;: la vision et l'objectif produit sont validés par le client.</li></ul></div>
         <div><h3>Mise à jour</h3>
-        <p class="nlink">Relisez la vision et l'objectif produit à chaque nouvelle version, ou dès que ce que l'équipe apprend les remet en cause.</p></div>
+        <p class="nlink">À chaque nouvelle version, relisez la vision et choisissez un nouvel objectif produit. Faites-le plus tôt si ce que l'équipe apprend les remet en cause.</p></div>
         <div class="rs"><h3>Sources</h3><ul>
           <li><a href="https://www.prodpad.com/blog/product-vision-template/" rel="noopener">The Only Product Vision Template You'll Ever Need</a><span class="lg">EN</span><span class="mut">Janna Bastow · ProdPad</span></li>
           <li><a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf" rel="noopener">Le Guide Scrum (novembre 2020)</a><span class="lg">FR</span><span class="mut">Ken Schwaber et Jeff Sutherland · PDF officiel</span></li>
@@ -2055,8 +2056,8 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
         <div class="t-gh"><p class="nlink">Chaque user story devient un sous-ticket (sub-issue) de son epic&nbsp;: un ticket rattaché à un ticket parent. Le ticket de l'epic affiche alors ses user stories et la part terminée.</p>
         <ol class="psteps">
           <li><div><strong>L'étiquette <code>user-story</code> et le modèle <code>user-story.md</code></strong><span class="vln">L'étiquette <code>user-story</code> distingue les user stories des autres tickets. Le modèle <code>user-story.md</code> pré-remplit chaque ticket de user story.</span><ul><li>Créer l'étiquette <code>user-story</code>.</li></ul><ul><li>Ajouter <code>.github/ISSUE_TEMPLATE/user-story.md</code>.</li></ul></div></li>
-          <li><div><strong>Les tickets des user stories</strong><ul><li>Créer le ticket, avec le modèle «&nbsp;User story&nbsp;» s'il existe, puis le rattacher à son epic. Dans le ticket de l'epic, ouvrir la flèche à côté de «&nbsp;Create sub-issue&nbsp;», puis «&nbsp;Add existing issue&nbsp;».</li><li>Le titrer avec son identifiant&nbsp;: «&nbsp;DEP-01 Ajouter une dépense à parts égales&nbsp;».</li><li>Sous «&nbsp;Labels&nbsp;», poser l'étiquette <code>user-story</code>. Avec le modèle, elle est déjà posée.</li></ul><h5 class="nh5">Le ticket de l'epic Dépenses, une fois ses user stories rattachées</h5><div class="exr"><div class="ptk"><div class="tkh"><b>Epic · Dépenses (DEP)</b><code>#12</code></div><div class="tkb"><div><h5><span class="rp" aria-hidden="true">1</span>Sub-issues <span class="psub"><span class="rp" aria-hidden="true">2</span>0 sur 7 terminés</span></h5><div class="pprog" aria-hidden="true"><i style="width:0%"></i></div><div class="pmini"><span><code>#13</code>DEP-01 Ajouter une dépense à parts égales</span><em>Version 1</em></div><div class="pmini"><span><code>#14</code>DEP-02 Répartir une dépense à parts différentes</span><em>Version 2</em></div><div class="pmini"><span><code>#15</code>DEP-03 Ajouter une dépense en devise étrangère</span><em>Plus tard</em></div><div class="pmini"><span><code>#16</code>DEP-04 Voir l'effet d'une dépense sur les soldes avant de l'enregistrer</span><em>Version 2</em></div><div class="pmini"><span><code>#17</code>DEP-05 Fixer un plafond par dépense</span><em>Version 2</em></div><div class="pmini"><span><code>#22</code>DEP-06 Voir les dépenses du groupe</span><em>Version 1</em></div><div class="pmini"><span><code>#23</code>DEP-07 Filtrer les dépenses</span><em>Version 2</em></div></div></div></div><details class="pex"><summary>Comprendre cet exemple</summary><div class="pexb"><div class="pxn"><span class="rp">1</span><div>Les user stories de l'epic, avec leur version.</div></div><div class="pxn"><span class="rp">2</span><div>La part terminée. Elle avance à mesure que les user stories sont fermées.</div></div></div></details></div></div></li>
-          <li><div><strong>Les jalons des versions</strong><span class="vln">Un jalon (milestone) regroupe les tickets livrés ensemble. Ici, un jalon par version de la story map&nbsp;: «&nbsp;Version 1&nbsp;», «&nbsp;Version 2&nbsp;».</span><ul><li>Créer un jalon par version.</li><li>Rattacher chaque user story au jalon de sa version, sous «&nbsp;Milestone&nbsp;».</li></ul></div></li>
+          <li><div><strong>Les tickets des user stories</strong><ul><li>Créer le ticket, avec le modèle «&nbsp;User story&nbsp;» s'il existe, puis le rattacher à son epic. Dans le ticket de l'epic, ouvrir la flèche à côté de «&nbsp;Create sub-issue&nbsp;», puis «&nbsp;Add existing issue&nbsp;».</li><li>Le titrer avec son identifiant&nbsp;: «&nbsp;DEP-01 Ajouter une dépense à parts égales&nbsp;».</li><li>Sous «&nbsp;Labels&nbsp;», poser l'étiquette <code>user-story</code>. Avec le modèle, elle est déjà posée.</li></ul><h5 class="nh5">Le ticket de l'epic Dépenses, une fois ses user stories rattachées</h5><div class="exr"><div class="ptk"><div class="tkh"><b>Epic · Dépenses (DEP)</b><code>#12</code></div><div class="tkb"><div><h5><span class="rp" aria-hidden="true">1</span>Sub-issues <span class="psub"><span class="rp" aria-hidden="true">2</span>0 sur 7 terminés</span></h5><div class="pprog" aria-hidden="true"><i style="width:0%"></i></div><div class="pmini"><span><code>#13</code>DEP-01 Ajouter une dépense à parts égales</span><em>Version 1</em></div><div class="pmini"><span><code>#14</code>DEP-02 Répartir une dépense à parts différentes</span><em>Version 2</em></div><div class="pmini"><span><code>#15</code>DEP-03 Ajouter une dépense en devise étrangère</span></div><div class="pmini"><span><code>#16</code>DEP-04 Voir l'effet d'une dépense sur les soldes avant de l'enregistrer</span><em>Version 2</em></div><div class="pmini"><span><code>#17</code>DEP-05 Fixer un plafond par dépense</span><em>Version 2</em></div><div class="pmini"><span><code>#22</code>DEP-06 Voir les dépenses du groupe</span><em>Version 1</em></div><div class="pmini"><span><code>#23</code>DEP-07 Filtrer les dépenses</span><em>Version 2</em></div></div></div></div><details class="pex"><summary>Comprendre cet exemple</summary><div class="pexb"><div class="pxn"><span class="rp">1</span><div>Les user stories de l'epic, avec leur version.</div></div><div class="pxn"><span class="rp">2</span><div>La part terminée. Elle avance à mesure que les user stories sont fermées.</div></div></div></details></div></div></li>
+          <li><div><strong>Les jalons des versions</strong><span class="vln">Un jalon (milestone) regroupe les tickets livrés ensemble. Ici, un jalon par version de la story map&nbsp;: «&nbsp;Version 1&nbsp;», «&nbsp;Version 2&nbsp;».</span><ul><li>Créer un jalon par version.</li><li>Rattacher chaque user story au jalon de sa version, sous «&nbsp;Milestone&nbsp;». Une user story «&nbsp;Plus tard&nbsp;» n'a pas de jalon.</li></ul></div></li>
           <li><div><strong>Les dépendances entre user stories</strong><ul><li>Comme pour les epics&nbsp;: «&nbsp;Relationships&nbsp;», puis «&nbsp;Mark as blocked by&nbsp;».</li></ul></div></li>
           <li><div><strong>La vue «&nbsp;Backlog par epic&nbsp;»</strong><span class="vln">Le champ Parent issue indique l'epic de chaque ticket. Une vue regroupée par Parent issue range le backlog par epic, et affiche la part terminée de chaque epic.</span><ul><li>Dans le projet, «&nbsp;New view&nbsp;», puis «&nbsp;Table&nbsp;».</li><li>Filtrer avec <code>label:user-story</code>, dans «&nbsp;Filter by keyword or by field&nbsp;».</li><li>Afficher Milestone&nbsp;: «&nbsp;View&nbsp;», puis «&nbsp;Fields&nbsp;».</li><li>Regrouper par Parent issue&nbsp;: «&nbsp;View&nbsp;», puis «&nbsp;Group by&nbsp;».</li><li>Enregistrer&nbsp;: «&nbsp;Save&nbsp;», à droite du filtre.</li><li>Renommer la vue en «&nbsp;Backlog par epic&nbsp;»&nbsp;: la flèche à côté du nom de la vue, puis «&nbsp;Rename view&nbsp;».</li></ul></div></li>
         </ol></div></div>
@@ -2379,6 +2380,7 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
         </div>
         <div><h3>Comment les rédiger</h3>
         <ol class="psteps">
+          <li><div>Commencez par les user stories de la version 1. Les autres se précisent à l'approche de leur sprint.</div></li>
           <li><div>Réunissez au moins une personne qui connaît le besoin, une qui réalisera la user story et une qui la vérifiera. Prévoyez des fiches de quatre couleurs, ou un tableau en ligne, et environ 25&nbsp;minutes par user story.</div></li>
           <li><div>Écrivez la user story sur une fiche jaune. Posez-la en haut du mur, de la table ou du tableau en ligne&nbsp;: les autres fiches se rangeront en dessous.</div></li>
           <li><div>Écrivez dessous, sur des fiches bleues, les règles déjà connues&nbsp;: ce que la user story doit faire, quelle que soit la situation. Reprenez aussi les exigences de la liste qui s'appliquent à cette user story, avec leur identifiant.<span class="vex">Illustration&nbsp;: «&nbsp;La dépense est partagée à parts égales entre les participants choisis.&nbsp;»</span></div></li>
@@ -2529,7 +2531,7 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
     <section class="scr ve" id="ve-decider" data-title="Vue d'ensemble · Décider">
       <div class="eb">Phase 4 · Décider · Vue d'ensemble</div>
       <h2>Décider&nbsp;: quoi livrer, et quand</h2>
-      <p class="lead">Au début de la phase 4, chaque user story est précisée, mais rien ne dit lesquelles seront prêtes à l'échéance. À la fin, l'équipe sait ce qu'elle livre, ce qu'elle retire si le temps manque, et si elle peut terminer avant l'échéance toutes les user stories prévues.</p>
+      <p class="lead">Au début de la phase 4, les user stories sont écrites, mais rien ne dit lesquelles seront prêtes à l'échéance. À la fin, l'équipe sait ce qu'elle livre, ce qu'elle retire si le temps manque, et si elle peut terminer avant l'échéance toutes les user stories prévues.</p>
       <nav class="otoc" aria-labelledby="otoc-4"><h3 id="otoc-4">Table des matières</h3><ul><li><button type="button" data-goto="ve-decider-1">Les trois étapes</button></li><li><button type="button" data-goto="ve-decider-2">Les notions</button></li><li><button type="button" data-goto="ve-decider-3">Comment avancer</button></li><li><button type="button" data-goto="ve-decider-4">Sources</button></li></ul></nav>
       <div class="vbd">
         <div id="ve-decider-1"><h3>Les trois étapes</h3>
@@ -2972,7 +2974,7 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
         <ol class="psteps">
           <li><div>Réunissez toutes les personnes qui réaliseront les user stories. Seules ces personnes donnent des points.</div></li>
           <li><div>Choisissez une user story simple, que toute l'équipe comprend, et donnez-lui 2&nbsp;points&nbsp;: c'est la user story repère. Comparez ensuite toutes les autres user stories à la user story repère.<span class="vex">Exemple&nbsp;: «&nbsp;Créer un compte avec son e&#8209;mail&nbsp;» (<span class="nw">CPT-01</span>) vaut 2&nbsp;points.</span></div></li>
-          <li><div>Prenez les user stories une par une&nbsp;: les <span class="term" tabindex="0" data-term="MoSCoW">Must</span>, puis les Should, puis les Could. Une personne lit à voix haute la user story et ses critères d'acceptation. La personne qui connaît le mieux le besoin répond aux questions.</div></li>
+          <li><div>Prenez les user stories une par une&nbsp;: les <span class="term" tabindex="0" data-term="MoSCoW">Must</span>, puis les Should, puis les Could. Une personne lit à voix haute la user story et ses critères d'acceptation, s'ils sont écrits. La personne qui connaît le mieux le besoin répond aux questions.</div></li>
           <li><div>Chaque personne choisit une valeur sans la dire, et l'écrit sur un papier ou dans un outil en ligne. La valeur compte tout le travail nécessaire pour terminer la user story, y compris le travail que demande la <a href="#pr-preciser-qualite">Definition of Done</a>, comme les tests.<span class="vex">Valeurs possibles&nbsp;: 0, 1, 2, 3, 5, 8, 13, 20, 40, 100.</span></div></li>
           <li><div>Toutes les personnes montrent leur valeur en même temps. Personne n'est ainsi influencé par la réponse d'un autre.</div></li>
           <li><div>Comparez les valeurs&nbsp;:
@@ -3083,12 +3085,12 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
         <div><h3>Où mettre le plan</h3>
         <div class="t-gen"><ol class="psteps">
           <li><div>Sur le ticket de chaque user story, écrire le sprint prévu à côté de l'estimation.<span class="vex">Exemple&nbsp;: «&nbsp;Estimation&nbsp;: 3&nbsp;points, sprint 2&nbsp;».</span></div></li>
-          <li><div>Pour une user story retirée, remplacer la priorité par Won't, et effacer le sprint prévu.</div></li>
+          <li><div>Pour une user story retirée, remplacer la priorité par Won't et la version par «&nbsp;Plus tard&nbsp;», et effacer le sprint prévu.</div></li>
           <li><div>Regrouper le backlog par sprint, et additionner les points de chaque sprint.</div></li>
         </ol></div>
         <div class="t-gh"><ol class="psteps">
           <li><div><strong>Créer le champ «&nbsp;Sprint&nbsp;»</strong><span class="vln">Ce champ indique le sprint prévu pour chaque user story. GitHub appelle un sprint une «&nbsp;iteration&nbsp;».</span><ul><li>Dans une vue en tableau du projet&nbsp;: «&nbsp;+&nbsp;» à droite des colonnes, puis «&nbsp;Add field&nbsp;», puis «&nbsp;Create a project field&nbsp;».</li><li>Nommer le champ «&nbsp;Sprint&nbsp;», et choisir le type «&nbsp;Iteration&nbsp;».</li><li>Indiquer la date de début du premier sprint («&nbsp;Starts on&nbsp;») et la durée d'un sprint. GitHub crée les trois premiers sprints.</li><li>Pour ajouter un sprint ou des vacances, ouvrir les réglages du projet, puis le champ «&nbsp;Sprint&nbsp;». «&nbsp;Add iteration&nbsp;» ajoute un sprint, et «&nbsp;Insert break&nbsp;» une pause entre deux sprints.</li></ul></div></li>
-          <li><div><strong>Remplir le champ «&nbsp;Sprint&nbsp;»</strong><ul><li>Dans le ticket de chaque user story du plan, sous «&nbsp;Projects&nbsp;», choisir le sprint prévu.<span class="vex">Exemple&nbsp;: Sprint 2 pour <span class="nw">DEP-06</span>.</span></li><li>Dans le ticket d'une user story retirée du plan, vider le champ «&nbsp;Sprint&nbsp;», et choisir Won't dans le champ «&nbsp;Priority&nbsp;».</li></ul></div></li>
+          <li><div><strong>Remplir le champ «&nbsp;Sprint&nbsp;»</strong><ul><li>Dans le ticket de chaque user story du plan, sous «&nbsp;Projects&nbsp;», choisir le sprint prévu.<span class="vex">Exemple&nbsp;: Sprint 2 pour <span class="nw">DEP-06</span>.</span></li><li>Dans le ticket d'une user story retirée du plan, vider le champ «&nbsp;Sprint&nbsp;», choisir Won't dans le champ «&nbsp;Priority&nbsp;», et retirer le jalon.</li></ul></div></li>
           <li><div><strong>La vue «&nbsp;Sprints&nbsp;»</strong><span class="vln">La vue «&nbsp;Sprints&nbsp;» montre les user stories de chaque sprint, et la somme de leurs points.</span><ul><li>Dans le projet, «&nbsp;New view&nbsp;», puis «&nbsp;Table&nbsp;».</li><li>Filtrer avec <code>label:user-story</code>, dans «&nbsp;Filter by keyword or by field&nbsp;».</li><li>Afficher Priority et Points&nbsp;: «&nbsp;View&nbsp;», puis «&nbsp;Fields&nbsp;».</li><li>Regrouper par Sprint&nbsp;: «&nbsp;View&nbsp;», puis «&nbsp;Group by&nbsp;».</li><li>Afficher la somme&nbsp;: «&nbsp;View&nbsp;», puis «&nbsp;Field sum&nbsp;», puis Points.</li><li>Enregistrer la vue, puis la renommer en «&nbsp;Sprints&nbsp;».</li></ul></div></li>
         </ol></div>
         <div class="t-gen"><h5 class="nh5" style="margin-top:32px">Le backlog regroupé par sprint</h5><div class="exr"><div class="pbl mos" role="group" aria-label="Le plan des trois sprints, avec la priorité et les points de chaque user story">
@@ -3197,14 +3199,14 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
         <div class="t-gen"><ol class="psteps">
           <li><div><strong>Le tableau du sprint</strong><ul><li>Créer un tableau avec les colonnes À faire, En cours, En revue et Terminé.</li><li>N'afficher que les user stories du sprint en cours.</li><li>Écrire sur chaque ticket en cours le nom de la personne qui réalise la user story.</li></ul></div></li>
           <li><div><strong>La vélocité</strong><ul><li>À la fin de chaque sprint, noter la vélocité mesurée en tête du backlog, à côté de l'échéance.</li></ul></div></li>
-          <li><div><strong>Le plan mis à jour</strong><ul><li>Pour une user story retirée, remplacer la priorité par Won't, et effacer le sprint prévu.</li><li>Pour une user story déplacée, écrire son nouveau sprint.</li></ul></div></li>
+          <li><div><strong>Le plan mis à jour</strong><ul><li>Pour une user story retirée, remplacer la priorité par Won't et la version par «&nbsp;Plus tard&nbsp;», et effacer le sprint prévu.</li><li>Pour une user story déplacée, écrire son nouveau sprint.</li></ul></div></li>
         </ol></div>
         <div class="t-gh"><ol class="psteps">
           <li><div><strong>Le champ «&nbsp;Status&nbsp;»</strong><span class="vln">Ce champ indique l'état de chaque user story. GitHub crée ce champ avec le projet, avec les états Todo, In Progress et Done.</span><ul><li>Dans les réglages du projet, ouvrir le champ «&nbsp;Status&nbsp;», puis ajouter l'état In Review. GitHub place cet état en dernier&nbsp;: déplacer In Review à la souris, entre In Progress et Done.</li></ul></div></li>
           <li><div><strong>La vue «&nbsp;Sprint en cours&nbsp;»</strong><span class="vln">Cette vue affiche les user stories du sprint en cours, avec une colonne par état. GitHub appelle cet affichage «&nbsp;Board&nbsp;».</span><ul><li>Dans le projet, «&nbsp;New view&nbsp;», puis «&nbsp;Board&nbsp;».</li><li>Filtrer avec <code>label:user-story sprint:@current</code>, dans «&nbsp;Filter by keyword or by field&nbsp;».</li><li>Afficher Points&nbsp;: «&nbsp;View&nbsp;», puis «&nbsp;Fields&nbsp;».</li><li>Enregistrer la vue, puis la renommer en «&nbsp;Sprint en cours&nbsp;».</li></ul></div></li>
           <li><div><strong>L'état de chaque user story</strong><ul><li>Quand une personne commence une user story, ajouter son nom au ticket, sous «&nbsp;Assignees&nbsp;». Dans la vue «&nbsp;Sprint en cours&nbsp;», déplacer ensuite le ticket à la souris dans la colonne In Progress.</li><li>Quand la réalisation est finie, créer la pull request. Déplacer ensuite le ticket dans la colonne In Review.</li><li>À la fusion de la pull request, GitHub ferme le ticket et le place dans la colonne Done.</li></ul></div></li>
           <li><div><strong>La vélocité</strong><ul><li>À la fin d'un sprint, ajouter <code>status:Done</code> au filtre de la vue «&nbsp;Sprints&nbsp;»&nbsp;: la somme affichée pour ce sprint est la vélocité mesurée. Retirer ensuite ce filtre.</li></ul></div></li>
-          <li><div><strong>Le plan mis à jour</strong><ul><li>Pour une user story retirée, choisir Won't dans le champ «&nbsp;Priority&nbsp;», et vider le champ «&nbsp;Sprint&nbsp;».</li><li>Pour une user story déplacée, choisir son nouveau sprint.</li></ul></div></li>
+          <li><div><strong>Le plan mis à jour</strong><ul><li>Pour une user story retirée, choisir Won't dans le champ «&nbsp;Priority&nbsp;», vider le champ «&nbsp;Sprint&nbsp;», et retirer le jalon.</li><li>Pour une user story déplacée, choisir son nouveau sprint.</li></ul></div></li>
         </ol></div>
         <div class="t-gen"><h5 class="nh5" style="margin-top:32px">Le tableau du sprint, au milieu du sprint 1</h5></div><div class="t-gh"><h5 class="nh5" style="margin-top:32px">La vue «&nbsp;Sprint en cours&nbsp;», au milieu du sprint 1</h5></div>
         <div class="exr"><div class="pbd flow" role="group" aria-label="Le tableau au milieu du sprint 1, une colonne par état">
@@ -3219,7 +3221,7 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
           <ul class="ck"><li>Chaque user story en cours porte le nom de la personne qui la réalise.</li><li>Chaque user story terminée a toutes les cases de la Definition of Done cochées.</li><li>À la fin du sprint, le nouveau total prévu ne dépasse pas le nouveau total possible.</li><li>Si un client commande le produit&nbsp;: le client connaît les user stories retirées du plan.</li></ul>
         </div>
         <div><h3>Et ensuite</h3>
-        <p class="nlink">La méthode est terminée. L'équipe répète les deux parties de cette page jusqu'à l'échéance, puis livre le produit.</p></div>
+        <p class="nlink">La méthode est terminée. L'équipe répète les deux parties de cette page jusqu'à l'échéance, puis livre le produit et vérifie si l'objectif produit est atteint. Pour la version suivante, l'équipe choisit un nouvel objectif produit.</p></div>
         <div class="rs"><h3>Sources</h3><ul>
           <li><a href="https://www.atlassian.com/fr/agile/project-management/velocity-scrum" rel="noopener">Vélocité des sprints dans Scrum</a><span class="lg">FR</span><span class="mut">Atlassian · guide</span></li>
           <li><a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf" rel="noopener">Le Guide Scrum (novembre 2020)</a><span class="lg">FR</span><span class="mut">Ken Schwaber et Jeff Sutherland · PDF officiel</span></li>
@@ -3297,6 +3299,7 @@ Contrairement à [solution actuelle],
 - 
 
 ## Objectif produit (version 1)
+Que [utilisateurs] puissent [ce qu'ils pourront faire].
 </pre></div>
         <div class="code"><header><span>Profil utilisateur</span><button class="btn" type="button" data-copy="t2">Copier</button></header>
 <pre id="t2">## Nom du profil
@@ -3516,7 +3519,7 @@ Chemin du fichier .feature, ex. tests/features/prefixe-00.feature
       <div><h3>Le produit</h3>
       <dl class="gl">
         <div><dt>Vision</dt><dd>Phrase qui dit pour qui est le produit, quel besoin il couvre, ce qu'il apporte et ce qui le distingue de la solution actuelle, sans parler de fonctionnalités.</dd></div>
-        <div><dt>Objectif produit</dt><dd>Cible de la première version, choisie parmi les objectifs du projet. Il sert d'arbitre quand l'équipe hésite entre deux idées.</dd></div>
+        <div><dt>Objectif produit</dt><dd>Première étape vers la vision&nbsp;: ce que les utilisateurs pourront faire une fois la première version livrée. L'objectif produit précise l'un des objectifs du projet.</dd></div>
         <div><dt>Profil</dt><dd>Type d'utilisateur&nbsp;: son contexte, ses objectifs, ses frustrations actuelles et ce qu'il doit pouvoir faire dans le produit.</dd></div>
         <div><dt>Partie prenante</dt><dd>Personne concernée par le produit hors de l'équipe&nbsp;: client, évaluateur, futur utilisateur.</dd></div>
         <div><dt>Exigence</dt><dd>Condition que le produit doit remplir, imposée par une source extérieure à l'équipe (grille d'évaluation, cahier des charges, contrat, réglementation) ou décidée par l'équipe. Elle est fonctionnelle, non fonctionnelle ou une contrainte.</dd></div>
